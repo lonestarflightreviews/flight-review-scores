@@ -2,6 +2,8 @@
 
 This is where I store my flight review scores, migrated from Wix. The above repository provides the folder, disclaimers (on a separate README), and grade report (in PDF) for each flight, grouped per project name as how the Wix site was. The tables can be read below, and all is available within this README. Click on each FRITS number to access the grade report and summary. To access the leaderboard, [click here](https://docs.google.com/spreadsheets/d/16q5SUMAXMS3wIZdsOukP-j3OaZbi5wUWNJ1KmHRqSDY/edit?gid=0#gid=0).
 
+Flights denoted with * (asterisk) is the best of the year.
+
 ## FRITS 92 - 95 (Project Holleman)
 
 Named after Holleman Drive, College Station, TX.
