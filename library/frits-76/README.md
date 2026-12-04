@@ -13,6 +13,6 @@ There was a QR code for the in-flight Wi-Fi-based entertainment called "ScootHub
 
 Full leaderboard: https://docs.google.com/spreadsheets/d/16q5SUMAXMS3wIZdsOukP-j3OaZbi5wUWNJ1KmHRqSDY/edit?usp=sharing
 
-Grade report: https://github.com/lonestarflightreviews/flight-review-scores/blob/main/frits-76/gradereport_TR201.pdf
+Grade report: https://github.com/lonestarflightreviews/flight-review-scores/blob/main/library/frits-76/gradereport_TR201.pdf
 
 Trip link: https://youtu.be/9h0wK3WX_XQ

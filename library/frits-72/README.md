@@ -9,6 +9,6 @@ As usual, I will never lie, cheat, steal, or tolerate those who do.
 
 Full leaderboard: https://docs.google.com/spreadsheets/d/16q5SUMAXMS3wIZdsOukP-j3OaZbi5wUWNJ1KmHRqSDY/edit?usp=sharing
 
-Grade report: https://github.com/lonestarflightreviews/flight-review-scores/blob/main/frits-72/gradereport_nh843.pdf
+Grade report: https://github.com/lonestarflightreviews/flight-review-scores/blob/main/library/frits-72/gradereport_nh843.pdf
 
 Trip link: https://youtu.be/kU9pd3l7HDM

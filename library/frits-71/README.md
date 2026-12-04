@@ -11,6 +11,6 @@ Full leaderboard: https://docs.google.com/spreadsheets/d/16q5SUMAXMS3wIZdsOukP-j
 
 ## This flight earns the LSFR Best Flight Award 2025.
 
-Grade report: https://github.com/lonestarflightreviews/flight-review-scores/blob/main/frits-71/gradereport_nh117.pdf
+Grade report: https://github.com/lonestarflightreviews/flight-review-scores/blob/main/library/frits-71/gradereport_nh117.pdf
 
 Trip link: https://youtu.be/_IlPzRFEjUA

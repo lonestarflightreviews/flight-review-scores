@@ -13,6 +13,6 @@ available to restrict outside access, with users having to enter the captive por
 auto-deployed like most hotel Wi-Fis. I couldn't find any information about the captive portal or any guide about the Wi-Fi whatsoever, 
 other than searching for it before the flight, so I didn't put this aspect into my judgment.
 
-Grade report: https://github.com/lonestarflightreviews/flight-review-scores/blob/main/frits-74/gradereport_ak347.pdf
+Grade report: https://github.com/lonestarflightreviews/flight-review-scores/blob/main/library/frits-74/gradereport_ak347.pdf
 
 Trip link: https://youtu.be/qAAuKMgwZxQ
