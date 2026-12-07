@@ -261,9 +261,9 @@ Named after FM 158 - Boonville Road, Bryan, TX
 | [1](https://github.com/lonestarflightreviews/flight-review-scores/tree/main/library/frits-1) | Singapore Airlines SQ117* | Kuala Lumpur KUL - Singapore SIN | Airbus A330-300, 9V-STQ | 9.2/10 (A) |
 
 ## SWILIGHTS
-| SWILIGHTS# | Flight | Route | Aircraft |
-| --- | --- | --- | --- |
-| [1](https://youtu.be/gSMOyVDuCHo) | AirAsia AK349 | Yogyakarta JOG - Kuala Lumpur KUL | Airbus A320neo, 9M-NEO |
+| SWILIGHTS# | Flight | Route | Aircraft | Score |
+| --- | --- | --- | --- | --- |
+| [1](https://github.com/lonestarflightreviews/flight-review-scores/tree/main/library/swilights-1) | AirAsia AK349 | Yogyakarta JOG - Kuala Lumpur KUL | Airbus A320neo, 9M-NEO | N/A |
 
 ## AIRPOCTION
 
