@@ -10,10 +10,10 @@ Named after Holleman Drive, College Station, TX.
 
 | FRITS# | Flight | Route | Aircraft | Score |
 | --- | --- | --- | --- | --- |
-| [95](https://github.com/lonestarflightreviews/flight-review-scores/tree/main/library/frits-95) | Alaska Airlines AS542 | Seattle SEA - Dallas DFW | Boeing 737-900ER, TBA | TBA/10 (TBA) |
-| [94](https://github.com/lonestarflightreviews/flight-review-scores/tree/main/library/frits-94) | All Nippon Airways NH118 | Tokyo HND - Seattle SEA | Boeing 787-9, TBA | TBA/10 (TBA) |
-| [93](https://github.com/lonestarflightreviews/flight-review-scores/tree/main/library/frits-93) | All Nippon Airways NH842 | Singapore SIN - Tokyo HND | Boeing 787-9, TBA | TBA/10 (TBA) |
-| [92](https://github.com/lonestarflightreviews/flight-review-scores/tree/main/library/frits-92) | Scoot TR249 | Yogyakarta YIA - Singapore SIN | Airbus A321neo, TBA | TBA/10 (TBA) |
+| [93](https://github.com/lonestarflightreviews/flight-review-scores/tree/main/library/frits-93) | Alaska Airlines AS542 | Seattle SEA - Dallas DFW | Boeing 737-900ER, TBA | TBA/10 (TBA) |
+| [92](https://github.com/lonestarflightreviews/flight-review-scores/tree/main/library/frits-92) | All Nippon Airways NH118 | Tokyo HND - Seattle SEA | Boeing 787-9, TBA | TBA/10 (TBA) |
+| [91](https://github.com/lonestarflightreviews/flight-review-scores/tree/main/library/frits-91) | All Nippon Airways NH842 | Singapore SIN - Tokyo HND | Boeing 787-9, TBA | TBA/10 (TBA) |
+| [90](https://github.com/lonestarflightreviews/flight-review-scores/tree/main/library/frits-90) | Scoot TR249 | Yogyakarta YIA - Singapore SIN | Airbus A321neo, TBA | TBA/10 (TBA) |
 
 ## FRITS 86 - 91 (Project Longmire)
 
@@ -21,8 +21,6 @@ Named after Longmire Drive, College Station, TX.
 
 | FRITS# | Flight | Route | Aircraft | Score |
 | --- | --- | --- | --- | --- |
-| [91](https://github.com/lonestarflightreviews/flight-review-scores/tree/main/library/frits-91) | TBA | TBA | TBA | TBA |
-| [90](https://github.com/lonestarflightreviews/flight-review-scores/tree/main/library/frits-90) | TBA | TBA | TBA | TBA |
 | [89](https://github.com/lonestarflightreviews/flight-review-scores/tree/main/library/frits-89) | TBA | TBA | TBA | TBA |
 | [88](https://github.com/lonestarflightreviews/flight-review-scores/tree/main/library/frits-88) | TBA | TBA | TBA | TBA |
 | [87](https://github.com/lonestarflightreviews/flight-review-scores/tree/main/library/frits-87) | TBA | TBA | TBA | TBA |
