@@ -255,7 +255,8 @@ Named after FM 158 - Boonville Road, Bryan, TX
 | [5](https://github.com/lonestarflightreviews/flight-review-scores/tree/main/library/frits-5) | Southwest Airlines WN1420 | Buffalo BUF - Chicago MDW | Boeing 737-700, N224WN | 8.7/10 (B) |
 | [4](https://github.com/lonestarflightreviews/flight-review-scores/tree/main/library/frits-4) | Southwest Airlines WN2768 | Chicago MDW - Buffalo BUF | Boeing 737-700, N923WN | 8.6/10 (B) |
 | [3](https://github.com/lonestarflightreviews/flight-review-scores/tree/main/library/frits-3) | Southwest Airlines WN2591 | Seattle SEA - Chicago MDW | Boeing 737-700, N7477C | 8/10 (B) |
-| [2](https://github.com/lonestarflightreviews/flight-review-scores/tree/main/library/frits-2) | Korean Air KE19 | Seoul ICN - Seattle SEA | Boeing 777-300ER, HL8042 | 8.3/10 (B) |
+| [2b](https://github.com/lonestarflightreviews/flight-review-scores/tree/main/library/frits-2b) | Korean Air KE19 | Seoul ICN - Seattle SEA | Boeing 777-300ER, HL8042 | 8.3/10 (B) |
+| [2a](https://github.com/lonestarflightreviews/flight-review-scores/tree/main/library/frits-2a) | Korean Air KE644 | Singapore SIN - Seoul ICN | Boeing 777-300, HL7532 (?) | 9.2/10 (A) |
 | [1](https://github.com/lonestarflightreviews/flight-review-scores/tree/main/library/frits-1) | Singapore Airlines SQ117* | Kuala Lumpur KUL - Singapore SIN | Airbus A330-300, 9V-STQ | 9.2/10 (A) |
 
 ## SWILIGHTS
