@@ -4,7 +4,7 @@ This is where I store my flight review scores, migrated from Wix. The above repo
 
 Flights denoted with * (asterisk) is the best of the year, awarded annually with the exception of 2020 and 2021 due to the COVID-19 pandemic.
 
-## FRITS 92 - 95 (Project Holleman)
+## FRITS 90 - 93 (Project Holleman)
 
 Named after Holleman Drive, College Station, TX.
 
@@ -15,16 +15,16 @@ Named after Holleman Drive, College Station, TX.
 | [91](https://github.com/lonestarflightreviews/flight-review-scores/tree/main/library/frits-91) | All Nippon Airways NH842 | Singapore SIN - Tokyo HND | Boeing 787-9, TBA | TBA/10 (TBA) |
 | [90](https://github.com/lonestarflightreviews/flight-review-scores/tree/main/library/frits-90) | Scoot TR249 | Yogyakarta YIA - Singapore SIN | Airbus A321neo, TBA | TBA/10 (TBA) |
 
-## FRITS 86 - 91 (Project Longmire)
+## FRITS 86 - 89 (Project Brentwood)
 
-Named after Longmire Drive, College Station, TX.
+Named after Brentwood Drive, College Station, TX.
 
 | FRITS# | Flight | Route | Aircraft | Score |
 | --- | --- | --- | --- | --- |
-| [89](https://github.com/lonestarflightreviews/flight-review-scores/tree/main/library/frits-89) | TBA | TBA | TBA | TBA |
-| [88](https://github.com/lonestarflightreviews/flight-review-scores/tree/main/library/frits-88) | TBA | TBA | TBA | TBA |
-| [87](https://github.com/lonestarflightreviews/flight-review-scores/tree/main/library/frits-87) | TBA | TBA | TBA | TBA |
-| [86](https://github.com/lonestarflightreviews/flight-review-scores/tree/main/library/frits-86) | TBA | TBA | TBA | TBA |
+| [89](https://github.com/lonestarflightreviews/flight-review-scores/tree/main/library/frits-89) | Scoot TR246 | Singapore SIN - Yogyakarta YIA | Airbus A320neo, TBA | TBA/10 (TBA) |
+| [88](https://github.com/lonestarflightreviews/flight-review-scores/tree/main/library/frits-88) | Scoot TR866 | Taipei TPE - Singapore SIN | Boeing 787-8, TBA | TBA/10 (TBA) |
+| [87](https://github.com/lonestarflightreviews/flight-review-scores/tree/main/library/frits-87) | Scoot TR873 | Singapore SIN - Taipei TPE | Boeing 787-9, TBA | TBA/10 (TBA) |
+| [86](https://github.com/lonestarflightreviews/flight-review-scores/tree/main/library/frits-86) | Scoot TR247 | Yogyakarta YIA - Singapore SIN | Airbus A320neo, TBA | TBA/10 (TBA) |
 
 ## FRITS 82 - 85 (Project George Bush)
 

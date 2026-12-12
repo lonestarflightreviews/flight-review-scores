@@ -1,5 +1,5 @@
-# Notes for FRITS #9/MI152
+# Notes for FRITS #8/KE641
 
-Grade report: https://github.com/lonestarflightreviews/flight-review-scores/blob/main/library/frits-9/gradereport_mi152.pdf
+Grade report: https://github.com/lonestarflightreviews/flight-review-scores/blob/main/library/frits-8/gradereport_ke641.pdf
 
-Trip link: https://youtu.be/-C9X7xEzdu4
+Trip link: https://youtu.be/R-YPfDk-lwE
