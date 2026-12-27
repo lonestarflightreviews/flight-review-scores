@@ -11,4 +11,4 @@ Full leaderboard: https://docs.google.com/spreadsheets/d/16q5SUMAXMS3wIZdsOukP-j
 
 Grade report: TBA
 
-Trip link: TBA
+Trip link: https://youtu.be/o8lXgT4KnmI
