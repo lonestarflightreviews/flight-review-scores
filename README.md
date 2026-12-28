@@ -32,10 +32,10 @@ Named after FM2347 - George Bush Drive, College Station, TX.
 
 | FRITS# | Flight | Route | Aircraft | Score | Status |
 | --- | --- | --- | --- | --- | --- |
-| [85](https://github.com/lonestarflightreviews/flight-review-scores/tree/main/library/frits-85) | Scoot TR262 | Singapore SIN - Surabaya SUB | Boeing 787-8, TBA | TBA/10 (TBA) | Published |
-| [84](https://github.com/lonestarflightreviews/flight-review-scores/tree/main/library/frits-84) | All Nippon Airways NH843 | Tokyo HND - Singapore SIN | Boeing 787-10, TBA | TBA/10 (TBA) | Published |
-| [83](https://github.com/lonestarflightreviews/flight-review-scores/tree/main/library/frits-83) | All Nippon Airways NH117 | Seattle SEA - Tokyo HND | Boeing 787-9, TBA | TBA/10 (TBA) | Published |
-| [82](https://github.com/lonestarflightreviews/flight-review-scores/tree/main/library/frits-82) | Alaska Airlines AS543 | Dallas DFW - Seattle SEA | Boeing 737-900ER, TBA | TBA/10 (TBA) | Published |
+| [85](https://github.com/lonestarflightreviews/flight-review-scores/tree/main/library/frits-85) | Scoot TR262 | Singapore SIN - Surabaya SUB | Boeing 787-8, 9V-OFN | 9.3/10 (A) | Published |
+| [84](https://github.com/lonestarflightreviews/flight-review-scores/tree/main/library/frits-84) | All Nippon Airways NH843 | Tokyo HND - Singapore SIN | Boeing 787-10, JA902A | 9.8/10 (A) | Published |
+| [83](https://github.com/lonestarflightreviews/flight-review-scores/tree/main/library/frits-83) | All Nippon Airways NH117 | Seattle SEA - Tokyo HND | Boeing 787-9, JA895A | 9.8/10 (A) | Published |
+| [82](https://github.com/lonestarflightreviews/flight-review-scores/tree/main/library/frits-82) | Alaska Airlines AS543 | Dallas DFW - Seattle SEA | Boeing 737-900ER, N709AL | 9.3/10 (A) | Published |
 
 ## FRITS 80 - 81 (Project Rio Grande)
 
